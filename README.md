@@ -4,14 +4,17 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Array
 |  |
 | ------- |
+| [0169-majority-element](https://github.com/DeekshaaSharmaa/Leetcode/tree/master/0169-majority-element) |
 | [0912-sort-an-array](https://github.com/DeekshaaSharmaa/Leetcode/tree/master/0912-sort-an-array) |
 ## Divide and Conquer
 |  |
 | ------- |
+| [0169-majority-element](https://github.com/DeekshaaSharmaa/Leetcode/tree/master/0169-majority-element) |
 | [0912-sort-an-array](https://github.com/DeekshaaSharmaa/Leetcode/tree/master/0912-sort-an-array) |
 ## Sorting
 |  |
 | ------- |
+| [0169-majority-element](https://github.com/DeekshaaSharmaa/Leetcode/tree/master/0169-majority-element) |
 | [0912-sort-an-array](https://github.com/DeekshaaSharmaa/Leetcode/tree/master/0912-sort-an-array) |
 ## Heap (Priority Queue)
 |  |
@@ -32,5 +35,14 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Counting Sort
 |  |
 | ------- |
+| [0169-majority-element](https://github.com/DeekshaaSharmaa/Leetcode/tree/master/0169-majority-element) |
 | [0912-sort-an-array](https://github.com/DeekshaaSharmaa/Leetcode/tree/master/0912-sort-an-array) |
+## Hash Table
+|  |
+| ------- |
+| [0169-majority-element](https://github.com/DeekshaaSharmaa/Leetcode/tree/master/0169-majority-element) |
+## Boyer–Moore Majority Vote Algorithm
+|  |
+| ------- |
+| [0169-majority-element](https://github.com/DeekshaaSharmaa/Leetcode/tree/master/0169-majority-element) |
 <!---LeetCode Topics End-->
