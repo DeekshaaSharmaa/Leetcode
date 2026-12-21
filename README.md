@@ -4,6 +4,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Array
 |  |
 | ------- |
+| [0001-two-sum](https://github.com/DeekshaaSharmaa/Leetcode/tree/master/0001-two-sum) |
 | [0169-majority-element](https://github.com/DeekshaaSharmaa/Leetcode/tree/master/0169-majority-element) |
 | [0912-sort-an-array](https://github.com/DeekshaaSharmaa/Leetcode/tree/master/0912-sort-an-array) |
 ## Divide and Conquer
@@ -40,6 +41,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Hash Table
 |  |
 | ------- |
+| [0001-two-sum](https://github.com/DeekshaaSharmaa/Leetcode/tree/master/0001-two-sum) |
 | [0169-majority-element](https://github.com/DeekshaaSharmaa/Leetcode/tree/master/0169-majority-element) |
 ## Boyer–Moore Majority Vote Algorithm
 |  |
