@@ -8,6 +8,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0053-maximum-subarray](https://github.com/DeekshaaSharmaa/Leetcode/tree/master/0053-maximum-subarray) |
 | [0075-sort-colors](https://github.com/DeekshaaSharmaa/Leetcode/tree/master/0075-sort-colors) |
 | [0118-pascals-triangle](https://github.com/DeekshaaSharmaa/Leetcode/tree/master/0118-pascals-triangle) |
+| [0119-pascals-triangle-ii](https://github.com/DeekshaaSharmaa/Leetcode/tree/master/0119-pascals-triangle-ii) |
 | [0169-majority-element](https://github.com/DeekshaaSharmaa/Leetcode/tree/master/0169-majority-element) |
 | [0912-sort-an-array](https://github.com/DeekshaaSharmaa/Leetcode/tree/master/0912-sort-an-array) |
 ## Divide and Conquer
@@ -69,4 +70,5 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0053-maximum-subarray](https://github.com/DeekshaaSharmaa/Leetcode/tree/master/0053-maximum-subarray) |
 | [0118-pascals-triangle](https://github.com/DeekshaaSharmaa/Leetcode/tree/master/0118-pascals-triangle) |
+| [0119-pascals-triangle-ii](https://github.com/DeekshaaSharmaa/Leetcode/tree/master/0119-pascals-triangle-ii) |
 <!---LeetCode Topics End-->
